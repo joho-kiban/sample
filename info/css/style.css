@@ -1,0 +1,77 @@
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  overflow-y: scroll;
+}
+body{
+    background-color: #ffffff;
+    color: #151500;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0 32px;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    height: 56px;
+    width: auto;
+    mix-blend-mode: multiply;
+    box-sizing: border-box;
+    vertical-align: bottom;
+    display: inline-block;
+    transition: color 0.3s ease, transform 0.2s ease, opacity 0.3s ease;
+}
+.logo:active{
+    opacity: 0.8;
+    transform: translateY(2px);
+}
+
+.navigation{
+    width: 100%;
+    display: flex;
+    padding: 12px 12px;
+    border-bottom: 1px solid #ddd;
+    border-bottom: 2px solid #00bcd4;
+}
+.navigation a {
+    margin-right: 20px;
+    color: #155bb5;
+    text-decoration: none;
+}
+.option{
+    white-space: nowrap;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    color: #1e3a8a;
+    text-decoration: none;
+    text-align: center;
+    transition: transform 0.25s ease;
+}
+.option:hover{
+    font-weight: bold;
+    transform: translateY(1px);
+}
+.head-setting{
+    width: 100%;
+}
+.head{
+    display: block;
+    margin: 0 auto;
+}
+.big{
+    text-decoration: underline;
+    text-decoration-color: #00bcd4;
+    text-decoration-thickness: 4px;
+    text-underline-offset: 4px;
+}
+.news-item{
+  border: 2px solid #000000;
+  box-shadow: 0 2px 0 #000000;
+  border-radius: 8px;
+  overflow: hidden;
+}
